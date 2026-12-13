@@ -27,7 +27,7 @@ src/styles.css      tokens, layout, components, animation
 vendor/qrcode.js    QR generator (MIT, Kazuhiko Arase)
 assets/             brand images go here (see assets/README.md)
 tests/              node:test unit tests and the smoke test
-.github/workflows/  CI (tests)
+.github/workflows/  CI (tests) and GitHub Pages deploy
 ```
 
 ## Before you publish
@@ -35,7 +35,7 @@ tests/              node:test unit tests and the smoke test
 2. **Legal copy and numbers are invented.** Fees, limits, timings and the "Why we ask" text in `src/content.js` were written for this prototype and have not been reviewed by counsel. Replace them before showing this to real customers.
 3. **Pick a licence** and add a `LICENSE` file. None is included.
 4. The site is marked `noindex`. Remove the robots meta in `index.html` if you want it indexed.
-5. GitHub Pages serves the repository's `main` branch from `/`.
+5. In GitHub: Settings → Pages → Source: **GitHub Actions**.
 
 ## What is simulated
 Identity checks, phone-to-desktop handoff, the camera capture and deposits are all simulated. Nothing is sent anywhere, and no data leaves the browser. The QR code is real: it opens this page with `#scan`, which starts the scanner on a phone (the real camera needs https or localhost).
